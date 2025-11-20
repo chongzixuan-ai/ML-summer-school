@@ -22,7 +22,7 @@ All files except for the `test.npy` can be found at the Kaggle ([https://www.kag
 
 ## Files
 
-*   **data_prep_bbh.py** - script for data generation (credit: [Dr. Hunter Gabbard](https://github.com/hagabbar/cnn_matchfiltering/))
+*   **data_prep_bbh.py** - script for data generation (credit: [Dr. Hunter Gabbard](https://github.com/chongzixuan-ai/ML-summer-school/))
 *   **utils.py** - supplemental script containing some useful functions
 *   **main.py** - main script for training / evaluation / submission
 *   **test.npy** - test data for submission
